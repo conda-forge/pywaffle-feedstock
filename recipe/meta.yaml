@@ -1,5 +1,5 @@
 {% set name = "PyWaffle" %}
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name|lower }}-{{ version }}.tar.gz
-  sha256: f2f30de1ad76ec0c2a982ff173812b13b17647d0d5080bb50d8eb59f5897e1f4
+  sha256: d5c6cd49daf4a2c0f72587cc3adf887046ce3d5df910fb26e166630d747c96b9
 
 build:
   noarch: python
